@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NextStep – AI Career Intelligence Platform</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)" />
+  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin />
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap)" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">?</span>
+        <span class="logo-text">NextStep</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#dashboard" class="nav-link">Dashboard</a></li>
+        <li><a href="#roadmap" class="nav-link">Roadmap</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="btn-signin">Sign In</a>
+        <a href="#" class="btn-getstarted">Get Started</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-container">
+      <div class="hero-left" data-reveal>
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          AI-Powered Career Intelligence
+        </div>
+        <h1 class="hero-headline">
+          Your future starts<br />with the
+          <span class="highlight">truth.</span>
+        </h1>
+        <p class="hero-subtitle">
+          NextStep analyzes your skills, projects, and goals to give you a brutally honest reality check and a personalized roadmap to success in the tech industry.
+        </p>
+        <div class="hero-actions">
+          <a href="#" class="btn-primary">
+            Analyze My Profile
+            <svg xmlns="[w3.org](http://www.w3.org/2000/svg)" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#how-it-works" class="btn-secondary">
+            <span class="play-icon">?</span>
+            See How It Works
+          </a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-avatars">
+            <img src="[i.pravatar.cc](https://i.pravatar.cc/32?img=1)" alt="user" />
+            <img src="[i.pravatar.cc](https://i.pravatar.cc/32?img=2)" alt="user" />
+            <img src="[i.pravatar.cc](https://i.pravatar.cc/32?img=3)" alt="user" />
+            <img src="[i.pravatar.cc](https://i.pravatar.cc/32?img=4)" alt="user" />
+          </div>
+          <p>Trusted by <strong>1,000+</strong> students to make better career decisions</p>
+        </div>
+      </div>
+
+      <div class="hero-right" data-reveal data-delay="200">
+        <div class="hero-illustration">
+          <div class="glow-ring glow-ring-1"></div>
+          <div class="glow-ring glow-ring-2"></div>
+          <div class="glow-ring glow-ring-3"></div>
+          <div class="human-silhouette">
+            <svg viewBox="0 0 200 400" fill="none" xmlns="[w3.org](http://www.w3.org/2000/svg)">
+              <ellipse cx="100" cy="340" rx="70" ry="20" fill="url(#shadowGrad)" opacity="0.5"/>
+              <circle cx="100" cy="60" r="35" fill="url(#bodyGrad)" opacity="0.85"/>
+              <path d="M60 110 Q100 95 140 110 L155 220 Q100 235 45 220 Z" fill="url(#bodyGrad)" opacity="0.85"/>
+              <path d="M60 115 L30 200 Q25 215 35 220 L55 210 L70 150" fill="url(#bodyGrad)" opacity="0.75"/>
+              <path d="M140 115 L170 200 Q175 215 165 220 L145 210 L130 150" fill="url(#bodyGrad)" opacity="0.75"/>
+              <path d="M75 220 L65 330 Q63 345 78 345 L90 345 L95 240" fill="url(#bodyGrad)" opacity="0.75"/>
+              <path d="M125 220 L135 330 Q137 345 122 345 L110 345 L105 240" fill="url(#bodyGrad)" opacity="0.75"/>
+              <defs>
+                <radialGradient id="bodyGrad" cx="50%" cy="30%" r="70%">
+                  <stop offset="0%" stop-color="#ff7a2f" stop-opacity="0.6"/>
+                  <stop offset="100%" stop-color="#1a0a00" stop-opacity="0.3"/>
+                </radialGradient>
+                <radialGradient id="shadowGrad" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#ff6a00" stop-opacity="0.4"/>
+                  <stop offset="100%" stop-color="#ff6a00" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+            </svg>
+          </div>
+
+          <!-- Career Reality Analysis Card -->
+          <div class="float-card card-analysis float-1">
+            <div class="card-header-label">Career Reality Analysis</div>
+            <div class="card-body-split">
+              <div class="skills-col">
+                <div class="mini-label">Skills Overview</div>
+                <div class="skill-bar-mini"><span>React</span><div class="bar"><div style="width:70%"></div></div></div>
+                <div class="skill-bar-mini"><span>Node.js</span><div class="bar"><div style="width:60%"></div></div></div>
+                <div class="skill-bar-mini"><span>CSS</span><div class="bar"><div style="width:65%"></div></div></div>
+                <div class="skill-bar-mini"><span>System Design</span><div class="bar"><div style="width:30%"></div></div></div>
+                <div class="skill-bar-mini"><span>Communication</span><div class="bar"><div style="width:45%"></div></div></div>
+              </div>
+              <div class="readiness-col">
+                <div class="mini-label">Career Readiness</div>
+                <div class="radial-mini">
+                  <svg viewBox="0 0 80 80">
+                    <circle cx="40" cy="40" r="32" fill="none" stroke="#1e1e1e" stroke-width="8"/>
+                    <circle cx="40" cy="40" r="32" fill="none" stroke="url(#og)" stroke-width="8"
+                      stroke-dasharray="201" stroke-dashoffset="77" stroke-linecap="round"
+                      transform="rotate(-90 40 40)"/>
+                    <text x="40" y="45" text-anchor="middle" fill="#ff6a00" font-size="14" font-weight="700">62%</text>
+                    <defs>
+                      <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#ff6a00"/>
+                        <stop offset="100%" stop-color="#ff9f43"/>
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                  <div class="radial-label">Not Ready Yet</div>
+                </div>
+                <div class="top-rec-label">Top Recommendation</div>
+                <div class="rec-item">? Improve DSA</div>
+                <div class="rec-item">?? Build Real Projects</div>
+                <div class="rec-item">?? Level System Design</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI Analysis Floating Card -->
+          <div class="float-card card-ai float-2">
+            <div class="card-icon-row">
+              <span class="ai-icon">??</span>
+              <div>
+                <div class="card-title-sm">AI Analysis Complete</div>
+                <div class="card-sub-sm">3 critical gaps found</div>
+              </div>
+            </div>
+            <div class="ai-progress-row">
+              <div class="ai-prog-bar" style="--w:72%"></div>
+              <span>72% match</span>
+            </div>
+          </div>
+
+          <!-- Score Card -->
+          <div class="float-card card-score float-3">
+            <div class="score-label">Career Score</div>
+            <div class="score-value">7.2<span>/10</span></div>
+            <div class="score-trend">? +1.4 this week</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TRUSTED BY ========== -->
+  <section class="trusted" id="trusted">
+    <div class="trusted-container">
+      <p class="trusted-label">Powered By Advanced AI & Tools</p>
+      <div class="trusted-logos">
+        <div class="logo-item">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+          Gemini
+        </div>
+        <div class="logo-item">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+          OpenAI
+        </div>
+        <div class="logo-item">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="#4DB33D"><path d="M17.193 9.555c-1.264-5.58-4.252-7.414-4.573-8.115-.28-.394-.53-.954-.735-1.44-.036.495-.055.685-.523 1.184-.723.566-4.438 3.682-4.74 10.02-.282 5.912 4.27 9.435 4.888 9.884l.07.05A73.49 73.49 0 0111.91 24h.481c.114-1.032.284-2.056.51-3.07.417-.296.604-.463.85-.693a11.342 11.342 0 003.639-8.464c.01-.814-.051-1.662-.197-2.218zm-5.336 8.195s0-8.291.275-8.29c.213 0 .49 10.695.49 10.695-.381-.045-.765-1.76-.765-2.405z"/></svg>
+          MongoDB
+        </div>
+        <div class="logo-item">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M11.5 2C6.26 2 2 6.26 2 11.5S6.26 21 11.5 21 21 16.74 21 11.5 16.74 2 11.5 2zm.5 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+          Next.js
+        </div>
+        <div class="logo-item">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="#61DAFB"><circle cx="12" cy="12" r="2.5"/><path fill="none" stroke="#61DAFB" stroke-width="1" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg>
+          React
+        </div>
+        <div class="logo-item">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="#FF9900"><path d="M18.75 11c0 4.28-3.47 7.75-7.75 7.75S3.25 15.28 3.25 11 6.72 3.25 11 3.25 18.75 6.72 18.75 11z"/></svg>
+          AWS
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES ========== -->
+  <section class="features" id="features">
+    <div class="section-container">
+      <div class="section-tag" data-reveal>Features</div>
+      <h2 class="section-title" data-reveal>
+        Everything You Need To <span class="highlight">Grow</span>
+      </h2>
+      <p class="section-subtitle" data-reveal>
+        A complete AI-powered toolkit designed to accelerate your career from where you are to where you want to be.
+      </p>
+      <div class="features-grid">
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon">??</div>
+          <h3>AI Reality Check</h3>
+          <p>Get a brutally honest analysis of your skills vs. industry expectations. No sugarcoating — just clarity.</p>
+          <div class="feature-badge">Core Feature</div>
+        </div>
+
+        <div class="feature-card featured" data-reveal data-delay="100">
+          <div class="feature-icon">??</div>
+          <h3>Career Readiness Score</h3>
+          <p>Know exactly where you stand with our advanced scoring system based on real hiring data.</p>
+          <div class="feature-badge">Most Popular</div>
+        </div>
+
+        <div class="feature-card" data-reveal data-delay="200">
+          <div class="feature-icon">??</div>
+          <h3>Skill Gap Analysis</h3>
+          <p>Identify what's holding you back and what you need to learn to reach your target role.</p>
+          <div class="feature-badge">AI-Powered</div>
+        </div>
+
+        <div class="feature-card" data-reveal data-delay="100">
+          <div class="feature-icon">???</div>
+          <h3>Personalized Roadmap</h3>
+          <p>Get a custom step-by-step plan tailored to your dream career with time estimates.</p>
+          <div class="feature-badge">Personalized</div>
+        </div>
+
+        <div class="feature-card" data-reveal data-delay="200">
+          <div class="feature-icon">??</div>
+          <h3>Resume Analysis</h3>
+          <p>AI reviews your resume against ATS systems and top recruiters' expectations instantly.</p>
+          <div class="feature-badge">ATS-Friendly</div>
+        </div>
+
+        <div class="feature-card" data-reveal data-delay="300">
+          <div class="feature-icon">??</div>
+          <h3>Interview Preparation</h3>
+          <p>Practice with AI-generated questions based on your target role and skill profile.</p>
+          <div class="feature-badge">Adaptive</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="section-container">
+      <div class="section-tag" data-reveal>Process</div>
+      <h2 class="section-title" data-reveal>How <span class="highlight">NextStep</span> Works</h2>
+      <p class="section-subtitle" data-reveal>Four simple steps to transform your career trajectory.</p>
+
+      <div class="steps-timeline">
+        <div class="timeline-line"></div>
+
+        <div class="step-item" data-reveal>
+          <div class="step-number">01</div>
+          <div class="step-card">
+            <div class="step-icon">??</div>
+            <h3>Upload Profile</h3>
+            <p>Share your resume, skills, GitHub, LinkedIn — everything that defines your professional self.</p>
+          </div>
+        </div>
+
+        <div class="step-item" data-reveal data-delay="150">
+          <div class="step-number">02</div>
+          <div class="step-card">
+            <div class="step-icon">??</div>
+            <h3>Analyze Skills</h3>
+            <p>Our AI engine deep-dives into your profile and benchmarks you against thousands of successful hires.</p>
+          </div>
+        </div>
+
+        <div class="step-item" data-reveal data-delay="300">
+          <div class="step-number">03</div>
+          <div class="step-card">
+            <div class="step-icon">??</div>
+            <h3>Find Gaps</h3>
+            <p>Discover exactly which skills, projects, and experiences are missing from your profile.</p>
+          </div>
+        </div>
+
+        <div class="step-item" data-reveal data-delay="450">
+          <div class="step-number">04</div>
+          <div class="step-card">
+            <div class="step-icon">??</div>
+            <h3>Get Roadmap</h3>
+            <p>Receive a custom, time-bound roadmap to close every gap and land your target role.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DASHBOARD PREVIEW ========== -->
+  <section class="dashboard-section" id="dashboard">
+    <div class="section-container">
+      <div class="section-tag" data-reveal>Live Preview</div>
+      <h2 class="section-title" data-reveal>Your Career <span class="highlight">Command Center</span></h2>
+      <p class="section-subtitle" data-reveal>Everything about your career in one intelligent dashboard.</p>
+
+      <div class="dashboard-wrapper" data-reveal>
+        <div class="dashboard-mock">
+
+          <!-- Sidebar -->
+          <aside class="dash-sidebar">
+            <div class="dash-logo">
+              <span>?</span> NextStep
+            </div>
+            <nav class="dash-nav">
+              <a href="#" class="dash-nav-item active">
+                <span class="dni">??</span> Dashboard
+              </a>
+              <a href="#" class="dash-nav-item">
+                <span class="dni">??</span> Profile Analysis
+              </a>
+              <a href="#" class="dash-nav-item">
+                <span class="dni">??</span> Skill Gap
+              </a>
+              <a href="#" class="dash-nav-item">
+                <span class="dni">???</span> Roadmap
+              </a>
+              <a href="#" class="dash-nav-item">
+                <span class="dni">??</span> Projects
+              </a>
+              <a href="#" class="dash-nav-item">
+                <span class="dni">??</span> Resume Preview
+              </a>
+              <a href="#" class="dash-nav-item">
+                <span class="dni">???</span> Career Paths
+              </a>
+              <a href="#" class="dash-nav-item">
+                <span class="dni">??</span> Settings
+              </a>
+            </nav>
+            <div class="dash-upgrade-card">
+              <div class="upgrade-icon">?</div>
+              <div class="upgrade-title">Upgrade To Pro</div>
+              <div class="upgrade-sub">Unlock advanced analytics and AI insights</div>
+              <button class="upgrade-btn">? Upgrade Now</button>
+            </div>
+          </aside>
+
+          <!-- Main Content -->
+          <main class="dash-main">
+            <div class="dash-topbar">
+              <div class="dash-welcome">
+                <h2>Welcome Back, Aman ??</h2>
+                <p>Here's your career analysis overview</p>
+              </div>
+              <div class="dash-topbar-right">
+                <button class="export-btn">?? Export Report</button>
+                <div class="dash-avatar">A</div>
+              </div>
+            </div>
+
+            <!-- Stat Cards -->
+            <div class="dash-stats">
+              <div class="stat-card">
+                <div class="stat-icon orange">??</div>
+                <div class="stat-info">
+                  <div class="stat-label">Career Readiness</div>
+                  <div class="stat-value orange-text">62%</div>
+                  <div class="stat-sub red-text">Not Ready Yet</div>
+                </div>
+                <div class="stat-ring">
+                  <svg viewBox="0 0 60 60">
+                    <circle cx="30" cy="30" r="24" fill="none" stroke="#1e1e1e" stroke-width="5"/>
+                    <circle cx="30" cy="30" r="24" fill="none" stroke="#ff6a00" stroke-width="5"
+                      stroke-dasharray="150.8" stroke-dashoffset="57.3" stroke-linecap="round"
+                      transform="rotate(-90 30 30)"/>
+                  </svg>
+                </div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-icon blue">??</div>
+                <div class="stat-info">
+                  <div class="stat-label">Skills Analyzed</div>
+                  <div class="stat-value" data-counter="18">0</div>
+                  <div class="stat-sub">Total Skills</div>
+                </div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-icon green">??</div>
+                <div class="stat-info">
+                  <div class="stat-label">Projects Built</div>
+                  <div class="stat-value" data-counter="7">0</div>
+                  <div class="stat-sub">Total Projects</div>
+                </div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-icon purple">??</div>
+                <div class="stat-info">
+                  <div class="stat-label">Ranking</div>
+                  <div class="stat-value rank-value">Top 34%</div>
+                  <div class="stat-sub">Among Peers</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bottom Row -->
+            <div class="dash-bottom-row">
+              <!-- Skill Gap Mini -->
+              <div class="dash-card skill-gap-mini">
+                <div class="dash-card-header">
+                  <h4>Skill Gap Analysis</h4>
+                </div>
+                <div class="radar-placeholder">
+                  <svg viewBox="0 0 200 180" class="radar-svg">
+                    <polygon points="100,20 160,60 155,130 100,165 45,130 40,60" fill="none" stroke="#2a2a2a" stroke-width="1"/>
+                    <polygon points="100,45 140,70 137,115 100,140 63,115 60,70" fill="none" stroke="#2a2a2a" stroke-width="1"/>
+                    <polygon points="100,70 120,82 118,108 100,118 82,108 80,82" fill="none" stroke="#2a2a2a" stroke-width="1"/>
+                    <!-- Data polygon -->
+                    <polygon points="100,30 148,65 142,122 100,155 52,118 55,65"
+                      fill="rgba(255,106,0,0.15)" stroke="#ff6a00" stroke-width="2"/>
+                    <!-- Axis labels -->
+                    <text x="100" y="15" text-anchor="middle" fill="#888" font-size="9">React</text>
+                    <text x="168" y="62" text-anchor="start" fill="#888" font-size="9">SQL</text>
+                    <text x="163" y="135" text-anchor="start" fill="#888" font-size="9">Node.js</text>
+                    <text x="100" y="178" text-anchor="middle" fill="#888" font-size="9">Communication</text>
+                    <text x="28" y="135" text-anchor="end" fill="#888" font-size="9">DSA</text>
+                    <text x="30" y="62" text-anchor="end" fill="#888" font-size="9">System Design</text>
+                  </svg>
+                  <div class="radar-legend">
+                    <span class="legend-dot orange-dot"></span> Your Level
+                    <span class="legend-dot gray-dot"></span> Required Level
+                  </div>
+                </div>
+              </div>
+
+              <!-- Missing Skills -->
+              <div class="dash-card missing-skills-card">
+                <div class="dash-card-header">
+                  <h4>Top Missing Skills</h4>
+                </div>
+                <div class="missing-list">
+                  <div class="missing-item"><span class="skill-dot orange-dot"></span>System Design <span class="level-tag beginner">Beginner</span></div>
+                  <div class="missing-item"><span class="skill-dot orange-dot"></span>Advanced DSA <span class="level-tag beginner">Beginner</span></div>
+                  <div class="missing-item"><span class="skill-dot orange-dot"></span>Docker <span class="level-tag beginner">Beginner</span></div>
+                  <div class="missing-item"><span class="skill-dot orange-dot"></span>AWS <span class="level-tag beginner">Beginner</span></div>
+                  <div class="missing-item"><span class="skill-dot orange-dot"></span>CI/CD <span class="level-tag beginner">Beginner</span></div>
+                </div>
+              </div>
+
+              <!-- Recommended Next Step -->
+              <div class="dash-card recommended-card">
+                <div class="dash-card-header">
+                  <h4>Recommended Next Step</h4>
+                </div>
+                <div class="recommend-body">
+                  <div class="recommend-icon">??</div>
+                  <h5>Build 2 Full Stack Projects</h5>
+                  <p>Apply your skills and build real world projects.</p>
+                  <div class="rec-timeline">? 4–5 Months</div>
+                  <button class="view-roadmap-btn">View Roadmap ?</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Roadmap Mini -->
+            <div class="dash-card roadmap-mini-card">
+              <div class="dash-card-header">
+                <h4>Your Personalized Roadmap</h4>
+                <a href="#roadmap" class="view-full-link">View Full Roadmap ?</a>
+              </div>
+              <div class="roadmap-steps-mini">
+                <div class="rm-step active-step"><div class="rm-dot"></div><span>Foundation</span><small>1–2 Months</small></div>
+                <div class="rm-line"></div>
+                <div class="rm-step active-step"><div class="rm-dot"></div><span>Skill Building</span><small>2–4 Months</small></div>
+                <div class="rm-line"></div>
+                <div class="rm-step current-step"><div class="rm-dot current-dot"></div><span>Project Building</span><small>3–5 Months</small></div>
+                <div class="rm-line inactive"></div>
+                <div class="rm-step"><div class="rm-dot inactive-dot"></div><span>Advanced</span><small>4–6 Months</small></div>
+                <div class="rm-line inactive"></div>
+                <div class="rm-step"><div class="rm-dot inactive-dot"></div><span>Placement Ready</span><small>6–8 Months</small></div>
+              </div>
+            </div>
+
+          </main>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ANALYTICS ========== -->
+  <section class="analytics-section" id="analytics">
+    <div class="section-container">
+      <div class="section-tag" data-reveal>Analytics</div>
+      <h2 class="section-title" data-reveal>Deep <span class="highlight">Analytics</span> At A Glance</h2>
+      <p class="section-subtitle" data-reveal>Visual breakdowns of your career health, skill distribution, and growth.</p>
+
+      <div class="analytics-grid">
+
+        <!-- Radar Chart -->
+        <div class="analytics-card" data-reveal>
+          <h4>Skill Radar</h4>
+          <div class="analytics-chart radar-chart-big">
+            <svg viewBox="0 0 260 240">
+              <polygon points="130,20 210,70 205,165 130,210 55,165 50,70" fill="none" stroke="#222" stroke-width="1"/>
+              <polygon points="130,48 185,82 181,145 130,175 79,145 75,82" fill="none" stroke="#222" stroke-width="1"/>
+              <polygon points="130,78 162,96 160,127 130,145 100,127 98,96" fill="none" stroke="#222" stroke-width="1"/>
+              <polygon points="130,30 198,75 193,158 130,200 62,153 58,75"
+                fill="rgba(255,106,0,0.12)" stroke="#ff6a00" stroke-width="2"/>
+              <polygon points="130,55 175,82 172,138 130,163 88,138 85,82"
+                fill="none" stroke="#ff9f43" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6"/>
+              <text x="130" y="14" text-anchor="middle" fill="#888" font-size="10">React</text>
+              <text x="218" y="72" text-anchor="start" fill="#888" font-size="10">SQL</text>
+              <text x="212" y="170" text-anchor="start" fill="#888" font-size="10">Node.js</text>
+              <text x="130" y="226" text-anchor="middle" fill="#888" font-size="10">Communication</text>
+              <text x="40" y="170" text-anchor="end" fill="#888" font-size="10">DSA</text>
+              <text x="40" y="72" text-anchor="end" fill="#888" font-size="10">System Design</text>
+            </svg>
+          </div>
+          <div class="chart-legend">
+            <span class="cl-item"><span class="cl-dot" style="background:#ff6a00"></span>Your Level</span>
+            <span class="cl-item"><span class="cl-dot" style="background:#ff9f43;opacity:0.6"></span>Required</span>
+          </div>
+        </div>
+
+        <!-- Skill Distribution -->
+        <div class="analytics-card" data-reveal data-delay="100">
+          <h4>Skill Distribution</h4>
+          <div class="dist-bars">
+            <div class="dist-item">
+              <span>Frontend</span>
+              <div class="dist-bar-track"><div class="dist-bar-fill" style="--target:78%" data-animate-bar="78"></div></div>
+              <span class="dist-pct">78%</span>
+            </div>
+            <div class="dist-item">
+              <span>Backend</span>
+              <div class="dist-bar-track"><div class="dist-bar-fill" style="--target:55%" data-animate-bar="55"></div></div>
+              <span class="dist-pct">55%</span>
+            </div>
+            <div class="dist-item">
+              <span>DSA</span>
+              <div class="dist-bar-track"><div class="dist-bar-fill" style="--target:40%" data-animate-bar="40"></div></div>
+              <span class="dist-pct">40%</span>
+            </div>
+            <div class="dist-item">
+              <span>DevOps</span>
+              <div class="dist-bar-track"><div class="dist-bar-fill" style="--target:22%" data-animate-bar="22"></div></div>
+              <span class="dist-pct">22%</span>
+            </div>
+            <div class="dist-item">
+              <span>System Design</span>
+              <div class="dist-bar-track"><div class="dist-bar-fill" style="--target:30%" data-animate-bar="30"></div></div>
+              <span class="dist-pct">30%</span>
+            </div>
+            <div class="dist-item">
+              <span>Soft Skills</span>
+              <div class="dist-bar-track"><div class="dist-bar-fill" style="--target:65%" data-animate-bar="65"></div></div>
+              <span class="dist-pct">65%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Weekly Activity -->
+        <div class="analytics-card wide-card" data-reveal data-delay="200">
+          <h4>Weekly Activity</h4>
+          <div class="weekly-chart">
+            <div class="weekly-bars">
+              <div class="wbar-group"><div class="wbar" style="--h:45%"></div><span>Mon</span></div>
+              <div class="wbar-group"><div class="wbar" style="--h:70%"></div><span>Tue</span></div>
+              <div class="wbar-group"><div class="wbar" style="--h:55%"></div><span>Wed</span></div>
+              <div class="wbar-group"><div class="wbar active-bar" style="--h:90%"></div><span>Thu</span></div>
+              <div class="wbar-group"><div class="wbar" style="--h:65%"></div><span>Fri</span></div>
+              <div class="wbar-group"><div class="wbar" style="--h:38%"></div><span>Sat</span></div>
+              <div class="wbar-group"><div class="wbar" style="--h:20%"></div><span>Sun</span></div>
+            </div>
+            <div class="weekly-stats">
+              <div class="ws-item"><div class="ws-val">24h</div><div class="ws-label">Time Spent</div></div>
+              <div class="ws-item"><div class="ws-val">12</div><div class="ws-label">Tasks Done</div></div>
+              <div class="ws-item"><div class="ws-val">3</div><div class="ws-label">New Skills</div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILL GAP ANALYSIS ========== -->
+  <section class="skill-gap-section" id="skill-gap">
+    <div class="section-container">
+      <div class="section-tag" data-reveal>Gap Analysis</div>
+      <h2 class="section-title" data-reveal>Skill <span class="highlight">Gap Analysis</span></h2>
+      <p class="section-subtitle" data-reveal>See exactly where you stand, what you have, and what you need to build.</p>
+
+      <div class="skill-gap-grid">
+
+        <div class="sg-column" data-reveal>
+          <div class="sg-col-header current">
+            <span>?</span> Current Skills
+          </div>
+          <div class="sg-items">
+            <div class="sg-item"><span class="sg-name">React.js</span><div class="sg-bar-wrap"><div class="sg-bar" style="--w:80%;--color:#22c55e"></div></div><span class="sg-pct">80%</span></div>
+            <div class="sg-item"><span class="sg-name">JavaScript</span><div class="sg-bar-wrap"><div class="sg-bar" style="--w:75%;--color:#22c55e"></div></div><span class="sg-pct">75%</span></div>
+            <div class="sg-item"><span class="sg-name">Node.js</span><div class="sg-bar-wrap"><div class="sg-bar" style="--w:60%;--color:#22c55e"></div></div><span class="sg-pct">60%</span></div>
+            <div class="sg-item"><span class="sg-name">CSS/Tailwind</span><div class="sg-bar-wrap"><div class="sg-bar" style="--w:70%;--color:#22c55e"></div></div><span class="sg-pct">70%</span></div>
+            <div class="sg-item"><span class="sg-name">MongoDB</span><div class="sg-bar-wrap"><div class="sg-bar" style="--w:50%;--color:#22c55e"></div></div><span class="sg-pct">50%</span></div>
+          </div>
+        </div>
+
+        <div class="sg-column" data-reveal data-delay="150">
+          <div class="sg-col-header missing">
+            <span>?</span> Missing Skills
+          </div>
+          <div class="sg-items">
+            <div class="sg-item"><span class="sg-name">System Design</span><div class="sg-bar-wrap"><div class="sg-bar" style="--w:15%;--color:#ef4444"></div></div><span class="sg-pct">15%</span></div>
+            <div class="sg-item"><span class="sg-name">Advanced DSA</span><div class="sg-bar-wrap"><div class="sg-bar" style="--w:25%;--color:#ef4444"></div></div><span class="sg-pct">25%</span></div>
+            <div class="sg-item"><span class="sg-name">Docker/K8s</span><div class="sg-bar-wrap"><div class="sg-bar" style="--w:10%;--color:#ef4444"></div></div><span class="sg-pct">10%</span></div>
+            <div class="sg-item"><span class="sg-name">AWS/Cloud</span><div class="sg-bar-wrap"><div class="sg-bar" style="--w:20%;--color:#ef4444"></div></div><span class="sg-pct">20%</span></div>
+            <div class="sg-item"><span class="sg-name">CI/CD Pipelines</span><div class="sg-bar-wrap"><div class="sg-bar" style="--w:5%;--color:#ef4444"></div></div><span class="sg-pct">5%</span></div>
+          </div>
+        </div>
+
+        <div class="sg-column" data-reveal data-delay="300">
+          <div class="sg-col-header recommended">
+            <span>?</span> Recommended Skills
+          </div>
+          <div class="sg-items">
+            <div class="sg-item"><span class="sg-name">TypeScript</span><div class="sg-bar-wrap"><div class="sg-bar" style="--w:0%;--color:#f59e0b" data-target="65"></div></div><span class="sg-pct">65%</span></div>
+            <div class="sg-item"><span class="sg-name">GraphQL</span><div class="sg-bar-wrap"><div class="sg-bar" style="--w:0%;--color:#f59e0b" data-target="50"></div></div><span class="sg-pct">50%</span></div>
+            <div class="sg-item"><span class="sg-name">Redis</span><div class="sg-bar-wrap"><div class="sg-bar" style="--w:0%;--color:#f59e0b" data-target="40"></div></div><span class="sg-pct">40%</span></div>
+            <div class="sg-item"><span class="sg-name">Microservices</span><div class="sg-bar-wrap"><div class="sg-bar" style="--w:0%;--color:#f59e0b" data-target="55"></div></div><span class="sg-pct">55%</span></div>
+            <div class="sg-item"><span class="sg-name">Testing (Jest)</span><div class="sg-bar-wrap"><div class="sg-bar" style="--w:0%;--color:#f59e0b" data-target="45"></div></div><span class="sg-pct">45%</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ROADMAP ========== -->
+  <section class="roadmap-section" id="roadmap">
+    <div class="section-container">
+      <div class="section-tag" data-reveal>Your Path</div>
+      <h2 class="section-title" data-reveal>Personalized <span class="highlight">Roadmap</span></h2>
+      <p class="section-subtitle" data-reveal>A clear, step-by-step path from where you are to placement-ready.</p>
+
+      <div class="roadmap-timeline">
+        <div class="roadmap-center-line"></div>
+
+        <div class="roadmap-item left-item" data-reveal>
+          <div class="roadmap-card">
+            <div class="rm-phase-num">Phase 01</div>
+            <h3>Foundation</h3>
+            <p>Master the core fundamentals — HTML, CSS, JavaScript, Git, and basic data structures.</p>
+            <div class="rm-tags"><span>HTML/CSS</span><span>JavaScript</span><span>Git</span></div>
+            <div class="rm-duration">? 1–2 Months</div>
+          </div>
+          <div class="roadmap-dot active-dot"></div>
+        </div>
+
+        <div class="roadmap-item right-item" data-reveal data-delay="100">
+          <div class="roadmap-dot active-dot"></div>
+          <div class="roadmap-card">
+            <div class="rm-phase-num">Phase 02</div>
+            <h3>Frontend Mastery</h3>
+            <p>Deep dive into React, TypeScript, state management, and modern frontend patterns.</p>
+            <div class="rm-tags"><span>React</span><span>TypeScript</span><span>Redux</span></div>
+            <div class="rm-duration">? 2–3 Months</div>
+          </div>
+        </div>
+
+        <div class="roadmap-item left-item" data-reveal data-delay="200">
+          <div class="roadmap-card">
+            <div class="rm-phase-num">Phase 03</div>
+            <h3>Backend Development</h3>
+            <p>Build robust APIs with Node.js, Express, databases, authentication, and caching.</p>
+            <div class="rm-tags"><span>Node.js</span><span>MongoDB</span><span>REST APIs</span></div>
+            <div class="rm-duration">? 2–3 Months</div>
+          </div>
+          <div class="roadmap-dot current-rdot"></div>
+        </div>
+
+        <div class="roadmap-item right-item" data-reveal data-delay="300">
+          <div class="roadmap-dot"></div>
+          <div class="roadmap-card upcoming">
+            <div class="rm-phase-num">Phase 04</div>
+            <h3>Projects & Portfolio</h3>
+            <p>Build 3+ full-stack real-world projects that demonstrate your complete skill set.</p>
+            <div class="rm-tags"><span>Full Stack</span><span>Deployment</span><span>GitHub</span></div>
+            <div class="rm-duration">? 3–5 Months</div>
+          </div>
+        </div>
+
+        <div class="roadmap-item left-item" data-reveal data-delay="400">
+          <div class="roadmap-card upcoming">
+            <div class="rm-phase-num">Phase 05</div>
+            <h3>DSA & Problem Solving</h3>
+            <p>Solve 150+ curated problems, master patterns, and prepare for technical interviews.</p>
+            <div class="rm-tags"><span>LeetCode</span><span>Patterns</span><span>Mock Tests</span></div>
+            <div class="rm-duration">? 4–6 Months</div>
+          </div>
+          <div class="roadmap-dot"></div>
+        </div>
+
+        <div class="roadmap-item right-item" data-reveal data-delay="500">
+          <div class="roadmap-dot final-dot"></div>
+          <div class="roadmap-card final-card">
+            <div class="rm-phase-num">Phase 06</div>
+            <h3>?? Placement Ready</h3>
+            <p>Resume polish, mock interviews, networking, and active job applications — you're ready!</p>
+            <div class="rm-tags"><span>Interviews</span><span>Networking</span><span>Offers</span></div>
+            <div class="rm-duration">? 6–8 Months Total</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="section-container">
+      <div class="section-tag" data-reveal>Success Stories</div>
+      <h2 class="section-title" data-reveal>What Students <span class="highlight">Say</span></h2>
+      <p class="section-subtitle" data-reveal>Real results from real people who took the NextStep.</p>
+
+      <div class="testimonials-slider" data-reveal>
+        <div class="testimonials-track" id="testimonialsTrack">
+
+          <div class="testimonial-card">
+            <div class="testi-quote">?</div>
+            <p>NextStep gave me the honest reality check I needed. Within 4 months of following the roadmap, I landed my first SDE role at a product-based company.</p>
+            <div class="testi-author">
+              <img src="[i.pravatar.cc](https://i.pravatar.cc/48?img=5)" alt="Priya" />
+              <div>
+                <strong>Priya Sharma</strong>
+                <span>SDE at Razorpay</span>
+              </div>
+              <div class="testi-stars">?????</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testi-quote">?</div>
+            <p>The skill gap analysis was eye-opening. I didn't know my DSA was so weak. After 3 months of focused practice, I cracked 2 FAANG interviews!</p>
+            <div class="testi-author">
+              <img src="[i.pravatar.cc](https://i.pravatar.cc/48?img=8)" alt="Rahul" />
+              <div>
+                <strong>Rahul Verma</strong>
+                <span>Engineer at Google</span>
+              </div>
+              <div class="testi-stars">?????</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testi-quote">?</div>
+            <p>I was applying for 6 months with no results. NextStep showed me exactly what was missing. Changed my approach and got 3 offers in 8 weeks.</p>
+            <div class="testi-author">
+              <img src="[i.pravatar.cc](https://i.pravatar.cc/48?img=11)" alt="Sneha" />
+              <div>
+                <strong>Sneha Patel</strong>
+                <span>Full Stack at Swiggy</span>
+              </div>
+              <div class="testi-stars">?????</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testi-quote">?</div>
+            <p>The resume analysis alone saved me months of wasted applications. The AI feedback is brutally honest and incredibly specific. 10/10 would recommend.</p>
+            <div class="testi-author">
+              <img src="[i.pravatar.cc](https://i.pravatar.cc/48?img=15)" alt="Arjun" />
+              <div>
+                <strong>Arjun Nair</strong>
+                <span>Backend at Zepto</span>
+              </div>
+              <div class="testi-stars">?????</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testi-quote">?</div>
+            <p>From a 45% career readiness score to 91% in 5 months. The personalized roadmap is genuinely different from generic tutorials. This is the real deal.</p>
+            <div class="testi-author">
+              <img src="[i.pravatar.cc](https://i.pravatar.cc/48?img=20)" alt="Kavya" />
+              <div>
+                <strong>Kavya Reddy</strong>
+                <span>ML Engineer at Flipkart</span>
+              </div>
+              <div class="testi-stars">?????</div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="testi-controls">
+          <button class="testi-btn" id="testiPrev" aria-label="Previous">?</button>
+          <div class="testi-dots" id="testiDots"></div>
+          <button class="testi-btn" id="testiNext" aria-label="Next">?</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="faq-section" id="faq">
+    <div class="section-container">
+      <div class="section-tag" data-reveal>FAQ</div>
+      <h2 class="section-title" data-reveal>Frequently Asked <span class="highlight">Questions</span></h2>
+      <p class="section-subtitle" data-reveal>Everything you need to know about NextStep.</p>
+
+      <div class="faq-list" data-reveal>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            How does NextStep analyze my skills?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>NextStep uses advanced AI models to analyze your uploaded resume, GitHub profile, and skill declarations. It benchmarks your profile against thousands of successful hires in your target role to generate a precise readiness score and gap analysis.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Is the Career Readiness Score accurate?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Our scoring system is trained on real hiring data from top tech companies. It considers technical skills, project depth, communication indicators, and role alignment. While no score is perfect, our users consistently report that the feedback matches real interview outcomes.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            How long does it take to see results?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Your initial analysis is ready within minutes of uploading your profile. Following the personalized roadmap, most users report significant skill improvement within 2–3 months and job readiness within 5–8 months depending on starting point.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            What does the Pro plan include?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Pro unlocks unlimited profile analyses, detailed company-specific gap reports, AI mock interviews with feedback, resume ATS optimization, direct recruiter connections, and priority support with career coaches.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Can I use NextStep if I'm a complete beginner?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely. NextStep is designed for all experience levels. For beginners, it creates a foundational roadmap from scratch. For experienced engineers, it identifies senior-level gaps and targets specific improvements for higher-level roles.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Is my data safe and private?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. Your profile data is encrypted and never shared with third parties. We use it solely to generate your analysis. You can delete your data at any time from your account settings.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact-section" id="contact">
+    <div class="section-container">
+      <div class="section-tag" data-reveal>Get In Touch</div>
+      <h2 class="section-title" data-reveal>Let's <span class="highlight">Talk</span></h2>
+      <p class="section-subtitle" data-reveal>Have questions? We'd love to hear from you.</p>
+
+      <div class="contact-grid" data-reveal>
+        <div class="contact-info">
+          <h3>We're here to help you succeed.</h3>
+          <p>Whether you have questions about features, pricing, or need a demo — reach out and our team will get back to you within 24 hours.</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <span class="ci-icon">??</span>
+              <div>
+                <strong>Email</strong>
+                <span>hello@nextstep.ai</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">??</span>
+              <div>
+                <strong>Live Chat</strong>
+                <span>Available 9 AM – 9 PM IST</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">??</span>
+              <div>
+                <strong>Twitter</strong>
+                <span>@NextStepAI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="contactName">Your Name</label>
+            <input type="text" id="contactName" placeholder="Aman Gupta" required />
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" placeholder="aman@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" placeholder="Tell us how we can help you..." rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary form-submit">
+            Send Message
+            <svg xmlns="[w3.org](http://www.w3.org/2000/svg)" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess">? Message sent! We'll get back to you soon.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-icon">?</span>
+            <span>NextStep</span>
+          </div>
+          <p>AI-powered career intelligence that gives you the honest truth and a clear path forward.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Twitter">??</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-link" aria-label="GitHub">?</a>
+            <a href="#" class="social-link" aria-label="Instagram">?</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#roadmap">Roadmap</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Changelog</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#">Press Kit</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Data Security</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 NextStep AI. All rights reserved. Built with ?? for ambitious developers.</p>
+        <p class="footer-sub">NextStep is not affiliated with any company mentioned on this site.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
